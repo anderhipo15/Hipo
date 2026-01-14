@@ -1,0 +1,40 @@
+hytale-server/
+ ├─ docs/
+ │   ├─ lore.md
+ │   ├─ reglas.md
+ │   ├─ roadmap.md
+ │   └─ monetizacion.md
+ ├─ server/
+ /hytale-server
+ ├─ core/
+ │   ├─ playerData.js
+ │   ├─ permissions.js
+ │   ├─ zones.js
+ │   └─ database.js
+ │
+ ├─ economy/
+ │   ├─ economy.js
+ │   └─ jobs.js
+ │
+ ├─ pvp/
+ │   ├─ pvpRules.js
+ │   ├─ crimeSystem.js
+ │   └─ bounty.js
+ │
+ ├─ rp/
+ │   ├─ rpNames.js
+ │   └─ eventsRP.js
+ │
+ ├─ factions/
+ │   ├─ factions.js
+ │   └─ wars.js
+ │
+ ├─ shop/
+ │   └─ ranks.js
+ │
+ ├─ admin/
+ │   ├─ moderation.js
+ │   └─ logs.js
+ │
+ └─ main.js
+
